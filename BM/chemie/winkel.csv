@@ -1,5 +1,5 @@
-tetraedisch;109
-linear;180
-trigonal-pyramidal;107
-trigonal-planar;120
-angular;104
+tetraedisch;109;4 einzelne Bindungen
+linear;180;2 Doppelbindungen
+trigonal-pyramidal;107;1 freies Elektronenpaar → Elektronenwolke
+trigonal-planar;120;kein freies Elektronenpaar + 3 Bindungen
+angular;104;2 freie Elektronenpaare + 2 Bindungen
